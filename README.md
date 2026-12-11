@@ -48,6 +48,7 @@ A curated list of awesome ESP8266/32 projects and code.
 - [Tasmotizer](https://github.com/tasmota/tasmotizer) - A graphical flashing tool for Tasmota firmware. Can manage Wi-Fi & MQTT settings, modules & templates.
 - [Arduino FS Plugin](https://github.com/esp8266/arduino-esp8266fs-plugin) - An Arduino plugin for filesystem uploads in the 8266.
 - [PlatformIO](https://github.com/platformio/platformio-core) - Cross Platform IDE and Debugger that supports both the ESP32 and ESP8266.
+- [FlashNode](https://github.com/gttealainctorw/FlashNode) - A browser-based ESP32 flasher (Web Serial + esptool-js) that checks the image against the detected chip before writing, with a serial monitor, MicroPython file manager and board self-test.
 
 ## Projects
 ### Smart Home and IoT
