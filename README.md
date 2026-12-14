@@ -33,6 +33,7 @@ A curated list of awesome ESP8266/32 projects and code.
 - [DeviceHive](https://devicehive.com/) - A firmware made as a client for DeviceHive's IoT data platform, only for the 8266.
 - [RT-Thread](https://github.com/RT-Thread/rt-thread) - Chinese open source firmware available for the ESP32.
 - [Sming Framework](https://github.com/SmingHub/Sming) - Superb C/C++ IoT Framework with support for ESP8266 and ESP32.
+- [P4CAN PureEdition](https://github.com/ldchenzee/P4CAN-PureEdition) - ESP32-P4 firmware for a three-channel automotive CAN module: Wi-Fi web UI, browser OTA and ESP32-C6/C5 co-processor builds.
 
 ## Tools
 - [ESP Flash Tool](http://espressif.com/en/support/download/other-tools) - The vanilla firmware flasher for both ESP's.
