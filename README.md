@@ -98,6 +98,7 @@ A curated list of awesome ESP8266/32 projects and code.
 
 - [mutantW_V1](https://mutantcybernetics.com/mutantW_V1.html) - An ESP32 based open source smartwatch with 1.7 inch display, WiFi, Bluetooth, NeoPixel and vibration.
 - [Open SmartWatch](https://open-smartwatch.github.io/) - A FOSS smartwatch with GPS, an inertial unit and an extremely cool 3D-printed case.
+- [Papier for Watchy](https://github.com/Norulab/watchy-papier) - A C++ watch face for ESP32 Watchy v2.0 with a PlatformIO build and a 200 × 200 e-paper preview.
 - [StickWatch](https://github.com/eggfly/StickWatch) - A smartwatch module based on the M5Stick, using the ESP32.
 - [Watchy](https://watchy.sqfmi.com) - An open source e-paper watch with lots of options for customization.
 
