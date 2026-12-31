@@ -122,6 +122,7 @@ A curated list of awesome ESP8266/32 projects and code.
 - [IRremoteESP8266](https://github.com/markszabo/IRremoteESP8266) - Emit and receive IR signals in the ESP8266.
 - [esphomelib](https://github.com/OttoWinter/esphomelib) - Framework to integrate with HomeAssistant in the 8266.
 - [TTS](https://github.com/jscrane/TTS) - A somehow good text to speech library for several Arduino devices, both ESP's included.
+- [Kanti TTS](https://github.com/kantiai/kanti-tts-esp-idf) - ESP-IDF component that makes English speech on the ESP32-S3, C3 or P4 itself, with no cloud.
 - [Free802.11](https://github.com/Jeija/esp32free80211) - Library to emit arbitrary 802.11 signals with the ESP32.
 - [Koyn](https://github.com/elkrem/koyn) - A decentralized Bitcoin library for the ESP32 and the ESP8266.
 - [TFTLibrary](https://github.com/loboris/ESP32_TFT_library) - TFT compatibility for the ESP32.
